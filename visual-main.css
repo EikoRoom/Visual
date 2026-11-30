@@ -1,8 +1,7 @@
 /* Visual CSS */
 /* By CG Groovy */
 /* September 2025 - November 2026 */
-/* Module QuickFlex*/
-/* Default Row Direction */
+/* [ FLEX ]  | Row Direction */
 .flex-TL{display:flex;flex-direction:row;align-content:flex-start;justify-content:flex-start;align-items:flex-start;}
 .flex-Top{display:flex;flex-direction:row;align-content:flex-start;justify-content:center;align-items:flex-start;}
 .flex-TR{display:flex;flex-direction:row;align-content:flex-start;justify-content:flex-end;align-items:flex-start;}
@@ -12,7 +11,7 @@
 .flex-BL{display:flex;flex-direction:row;align-content:flex-end;justify-content:flex-start;	align-items:flex-end;}
 .flex-Bottom{display:flex;flex-direction:row;align-content:flex-end;justify-content:center;align-items:flex-end;}
 .flex-BR{display:flex;flex-direction:row;align-content:flex-end;justify-content:flex-end;align-items:flex-end;}
-/* X for Inverse Row Direction */
+/* [ FLEX ] X | Inverse Row Direction */
 .xflex-TL{display:flex;flex-direction:row-reverse;align-content:flex-start;justify-content:flex-end;align-items:flex-start;}
 .xflex-Top{display:flex;flex-direction:row-reverse;align-content:flex-start;justify-content:center;	align-items:flex-start;}
 .xflex-TR{display:flex;flex-direction:row-reverse;align-content:flex-start;justify-content:flex-start;align-items:flex-start;}
@@ -22,7 +21,7 @@
 .xflex-BL{display:flex;flex-direction:row-reverse;align-content:flex-end;justify-content:flex-end;	align-items:flex-end;}
 .xflex-Bottom{display:flex;flex-direction:row-reverse;align-content:flex-end;justify-content:center;align-items:flex-end;}
 .xflex-BR{display:flex;flex-direction:row-reverse;align-content:flex-end;justify-content:flex-start;align-items:flex-end;}
-/* Y for Column Direction */
+/* [ FLEX ] Y | Column Direction */
 .yflex-TL{display:flex;flex-direction:column;align-content:flex-start;justify-content:flex-start;align-items:flex-start;}
 .yflex-Top{display:flex;flex-direction:column;align-content:center;justify-content:flex-start;align-items:center;}
 .yflex-TR{display:flex;flex-direction:column;align-content:flex-end;justify-content:flex-start;align-items:flex-end;}
@@ -32,7 +31,7 @@
 .yflex-BL{display:flex;flex-direction:column;align-content:flex-start;justify-content:flex-end;align-items:flex-start;}
 .yflex-Bottom{display:flex;flex-direction:column;align-content:center;justify-content:flex-end;align-items:center;}
 .yflex-BR{display:flex;flex-direction:column;align-content:flex-end;justify-content:flex-end;align-items:flex-end;}
-/* Z for Inverse Column Direction */
+/* [ FLEX ] Z | Inverse Column Direction */
 .zflex-TL{display:flex;flex-direction:column-reverse;align-content:flex-start;justify-content:flex-end;align-items:flex-start;}
 .zflex-Top{display:flex;flex-direction:column-reverse;align-content:center;justify-content:flex-end;align-items:center;}
 .zflex-TR{display:flex;flex-direction:column-reverse;align-content:flex-end;justify-content:flex-end;align-items:flex-end;}
@@ -42,25 +41,22 @@
 .zflex-BL{display:flex;flex-direction:column-reverse;align-content:flex-start;justify-content:flex-start;align-items:flex-start;}
 .zflex-Bottom{display:flex;flex-direction:column-reverse;align-content:center;justify-content:flex-start;align-items:center;}
 .zflex-BR{display:flex;flex-direction:column-reverse;align-content:flex-end;justify-content:flex-start;align-items:flex-end;}
-
-/*FLEX-WAY*/
-/*Minimum*/
+/* [ FLEX WAY ] Min | Minimum */
 .flex-WayMin{display:flex;flex-direction:row;align-content:center;justify-content:space-evenly;align-items:center;}
 .xflex-WayMin{display:flex;flex-direction:row-reverse;align-content:center;justify-content:space-evenly;align-items:center;}
 .yflex-WayMin{display:flex;flex-direction:column;align-content:center;justify-content:space-evenly;align-items:center;}
 .zflex-WayMin{display:flex;flex-direction:column-reverse;align-content:center;justify-content:space-evenly;align-items:center;}
-/*Default*/
+/* [ FLEX WAY ] | Default */
 .flex-Way{display:flex;flex-direction:row;align-content:center;justify-content:space-around;align-items:center;}
 .xflex-Way{display:flex;flex-direction:row-reverse;align-content:center;justify-content:space-around;align-items:center;}
 .yflex-Way{display:flex;flex-direction:column;align-content:center;justify-content:space-around;align-items:center;}
 .zflex-Way{display:flex;flex-direction:column-reverse;align-content:center;justify-content:space-around;align-items:center;}
-/*Maximum*/
+/* [ FLEX WAY ] Max | Maximum */
 .flex-WayMax{display:flex;flex-direction:row;align-content:center;justify-content:space-between;align-items:center;}
 .xflex-WayMax{display:flex;flex-direction:row-reverse;align-content:center;justify-content:space-between;align-items:center;}
 .yflex-WayMax{display:flex;flex-direction:column;align-content:center;justify-content:space-between;align-items:center;}
 .zflex-WayMax{display:flex;flex-direction:column-reverse;align-content:center;justify-content:space-between;align-items:center;}
-
-/* module bevel */
+/* [ BEVEL ] | Px */
 .bevel1{border-radius:1px;}
 .bevelTL1{border-top-left-radius:1px;}
 .bevelTR1{border-top-right-radius:1px;}
@@ -1861,8 +1857,7 @@
 .bevelTR360{border-top-right-radius:360px;}
 .bevelBL360{border-bottom-left-radius:360px;}
 .bevelBR360{border-bottom-right-radius:360px;}
-
-/* module inset */
+/* [ INSET ] | Percent  */
 .inset1{padding:1%;}
 .inset2{padding:2%;}
 .inset3{padding:3%;}
@@ -1963,8 +1958,7 @@
 .inset98{padding:98%;}
 .inset99{padding:99%;}
 .inset100{padding:100%;}
-
-/* inset in px */
+/* [ INSET ] PX | Px */
 .inset1px{padding:1px;}
 .inset2px{padding:2px;}
 .inset3px{padding:3px;}
@@ -2325,8 +2319,7 @@
 .inset358px{padding:358px;}
 .inset359px{padding:359px;}
 .inset360px{padding:360px;}
-
-/*MOVE*/
+/* [ MOVE ] | Percent */
 .moveTop1{transform:translateY(-1%);}
 .moveRight1{transform:translateX(1%);}
 .moveBottom1{transform:translateY(1%);}
@@ -2727,7 +2720,7 @@
 .moveRight100{transform:translateX(100%);}
 .moveBottom100{transform:translateY(100%);}
 .moveLeft100{transform:translateX(-100%);}
-/*MOVE pixel*/
+/* [ MOVE ] | Pixel */
 .moveTop1px{transform:translateY(-1px);}
 .moveRight1px{transform:translateX(1px);}
 .moveBottom1px{transform:translateY(1px);}
@@ -4168,8 +4161,7 @@
 .moveRight360px{transform:translateX(360px);}
 .moveBottom360px{transform:translateY(360px);}
 .moveLeft360px{transform:translateX(-360px);}
-
-/*ROTATE*/
+/* [ ROTATE ] | Deg */
 .rotate1{transform:rotate(1deg);}
 .rotate2{transform:rotate(2deg);}
 .rotate3{transform:rotate(3deg);}
@@ -4530,7 +4522,7 @@
 .rotate358{transform:rotate(358deg);}
 .rotate359{transform:rotate(359deg);}
 .rotate360{transform:rotate(360deg);}
-/* SCALING */
+/* [ SCALING ] | Percent */
 .scale1{width:1%;height:1%;}
 .scale2{width:2%;height:2%;}
 .scale3{width:3%;height:3%;}
@@ -4631,7 +4623,7 @@
 .scale98{width:98%;height:98%;}
 .scale99{width:99%;height:99%;}
 .scale100{width:100%;height:100%;}
-/* Scaling only X */
+/* [ SCALING ] X | Percent */
 .scaleX1{width:1%;}
 .scaleX2{width:2%;}
 .scaleX3{width:3%;}
@@ -4732,7 +4724,7 @@
 .scaleX98{width:98%;}
 .scaleX99{width:99%;}
 .scaleX100{width:100%;}
-/* scaling only Y percent */
+/* [ SCALING ] Y | Percent */
 .scaleY1{height:1%;}
 .scaleY2{height:2%;}
 .scaleY3{height:3%;}
@@ -4833,7 +4825,7 @@
 .scaleY98{height:98%;}
 .scaleY99{height:99%;}
 .scaleY100{height:100%;}
-/* scaling pixel */
+/* [ SCALING ] Px | Px */
 .scale1px{width:1px;height:1px;}
 .scale2px{width:2px;height:2px;}
 .scale3px{width:3px;height:3px;}
@@ -5194,7 +5186,7 @@
 .scale358px{width:358px;height:358px;}
 .scale359px{width:359px;height:359px;}
 .scale360px{width:360px;height:360px;}
-/* scaling only X px */
+/* [ SCALING ] X | Px */
 .scaleX1px{width:1px;}
 .scaleX2px{width:2px;}
 .scaleX3px{width:3px;}
@@ -5555,7 +5547,7 @@
 .scaleX358px{width:358px;}
 .scaleX359px{width:359px;}
 .scaleX360px{width:360px;}
-/* scaling only Y px */
+/* [ SCALING ] Y | Px */
 .scaleY1px{height:1px;}
 .scaleY2px{height:2px;}
 .scaleY3px{height:3px;}
@@ -5916,7 +5908,7 @@
 .scaleY358px{height:358px;}
 .scaleY359px{height:359px;}
 .scaleY360px{height:360px;}
-/*SPOT*/
+/* [ SPOT ] | Px // [ XSPOT ] | Px */
 .spotTL1{box-shadow:2vh 2vh 1px #000;}
 .spotTop1{box-shadow:0 2vh 1px #000;}
 .spotTR1{box-shadow:-2vh 2vh 1px #000;}
@@ -12397,8 +12389,7 @@
 .xspotBL360{box-shadow:2vh -2vh 360px #000 inset;}
 .xspotBottom360{box-shadow: 0 -2vh 360px #000 inset;}
 .xspotBR360{box-shadow:-2vh -2vh 360px #000 inset;}
-
-/*WIRE*/
+/* [ WIRE ] */
 .wire,.wire1,.wire2,.wire3,.wire4,.wire5 {border:solid 3px black;position: relative;}
 .wire::before,.wire1::before {
   content:"";
@@ -12440,8 +12431,7 @@
   background-color: black;
   clip-path: polygon(0% 0%,5% 0%,50% 45%,95% 0%,100% 0%,100% 5%,55% 50%,100% 95%,100% 100%,95% 100%,50% 55%,5% 100%,0% 100%,0% 95%,45% 50%,0% 5%);
 }
-
-/* WIREFRAME */
+/* [ WIREFRAME ] */
 .wireframe,.wireframe div{border:solid 3px black;}
 .wireframe1,.wireframe1 div{border:solid 1px black;}
 .wireframe2,.wireframe2 div{border:solid 2px black;}
